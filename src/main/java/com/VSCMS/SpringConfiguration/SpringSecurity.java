@@ -1,4 +1,4 @@
-package com.VSCMS.Vehicle.Service.Center.Management.System.SpringConfiguration;
+package com.VSCMS.SpringConfiguration;
 
 import java.io.IOException;
 
@@ -17,10 +17,10 @@ public class SpringSecurity {
     	https.csrf(csrf -> csrf.disable())
     	.authorizeHttpRequests(auth -> auth.anyRequest().permitAll());
     	
-        
 
         return https.build();
 
     }
 
+    
 }

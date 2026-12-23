@@ -1,4 +1,4 @@
-package com.VSCMS.Vehicle.Service.Center.Management.System;
+package com.VSCMS;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

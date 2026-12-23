@@ -1,0 +1,35 @@
+Vehicle Service Center Management System
+Client: ABC Automotive Services Pvt. Ltd.
+
+Industry: Automobile servicing and maintenance
+
+Business locations: Chennai, Coimbatore, Bangalore and Hyderabad.
+
+Current situation: All service center operations are managed manually or using Excel spreadsheets.
+
+Your responsibility: Develop a centralized software system to automate our business.
+
+Business Problem 
+-Running 4  vechicle service centers
+-Vechicle and service history details (are maintained in excel)
+-Customer information get duplicated 
+-Employees face difficulties to find the previous service history 
+- customer have to repeatly write vechile information 
+
+Appointment Booking 
+-Duplicate Appointment
+-Include mechanics availablity to the customer 
+- Customer should book the apointment with the apointment availablity should visible 
+
+Role wise Acess and Branch wirse Acess
+
+customer should track their  repaired vechicle , so the each customer has its own mechanics should be assigned, that mechanics should put the entry , this details should visible to that branch manager,admin and super admn 
+in there all information should be visible
+
+
+each branch has each spare centers , they are providing that 
+our mission is to track that stocks, generate the low stock alert, prevent negetive inventory 
+
+
+
+
